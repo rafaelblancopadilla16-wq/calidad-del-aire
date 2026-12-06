@@ -1,0 +1,17 @@
+ROTULO WEB
+
+Abre rotulo.html para ver una demostración. Para usarlo en otra página:
+
+1. Copia rotulo.js junto a tu página (o súbelo a tu servidor).
+2. Añade esto donde quieras que aparezca el rótulo:
+
+   <ribbon-label
+     headline="UN TITULAR FIJO"
+     messages="Primer subtítulo|Segundo subtítulo|Tercer subtítulo"
+     speed="18">
+   </ribbon-label>
+   <script src="rotulo.js"></script>
+
+El atributo headline define el texto fijo. En messages, separa cada frase con |.
+speed indica los segundos por vuelta; un número menor hace el movimiento más rápido.
+El componente es adaptable y encapsula sus estilos para convivir con los de la página.
